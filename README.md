@@ -4,7 +4,7 @@
 
 ## 🚀 About Me
 
-Computer vision engineer with a Ph.D. in MRI image denoising and 4 years of independent applied research.
+Computer vision engineer with a Ph.D. in Ma Ph.D. in computer vision focused on MRI image denoising and 4 years of independent applied research.
 I build detection models from scratch and deploy them for fast inference.
 
 ```yaml
